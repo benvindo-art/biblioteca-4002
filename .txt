@@ -1,0 +1,21 @@
+biblioteca_virtual/
+├── index.php
+├── login.php
+├── register.php
+├── dashboard.php
+├── upload.php
+├── meus_livros.php
+├── biblioteca.php
+├── perfil.php
+├── logout.php
+├── visualizar_livro.php
+├── download.php
+├── salvar_livro.php
+├── excluir_livro.php
+├── 404.php
+├── .htaccess
+├── .user.ini
+├── config/
+│   └── database.php
+├── INSTALACAO.txt
+└── setup_termux.sh

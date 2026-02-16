@@ -1,0 +1,60 @@
+=== INSTALAÇÃO NO AWEBSERVER ===
+
+1. COPIAR ARQUIVOS:
+   - Coloque TODOS os arquivos na pasta:
+     /storage/emulated/0/AWebServer/www/biblioteca_virtual/
+   
+   OU use o File Manager do AWebServer para copiar.
+
+2. CRIAR BANCO DE DADOS:
+   a) Abra o AWebServer
+   b) Toque em "phpMyAdmin"
+   c) Login:
+      Usuário: root
+      Senha: [deixe em branco]
+   d) Clique em "Novo" (canto superior esquerdo)
+   e) Nome do banco: biblioteca_virtual
+   f) Codificação: utf8mb4_general_ci
+   g) Clique em "Criar"
+
+3. IMPORTAR SQL:
+   a) Selecione o banco 'biblioteca_virtual'
+   b) Clique na aba "SQL"
+   c) Cole TODO o código SQL do início do projeto
+   d) Clique em "Executar"
+
+4. INICIAR SERVIDOR:
+   a) Volte ao menu do AWebServer
+   b) Toque em "Start"
+   c) Anote o IP e porta (ex: 192.168.1.100:8080)
+
+5. ACESSAR SISTEMA:
+   No navegador do telemóvel:
+   http://192.168.1.100:8080/biblioteca_virtual/
+
+   OU no mesmo telemóvel:
+   http://localhost:8080/biblioteca_virtual/
+
+=== DADOS PARA TESTE ===
+
+Crie manualmente no phpMyAdmin na tabela 'usuarios':
+
+INSERT INTO usuarios (nome, email, senha, tipo) VALUES
+('Professor Teste', 'professor@teste.com', '$2y$10$SuMJWq1QKX7q6B8h6LkzKuB4NQwQeZ5JvX8Ld9qFgHjR7tYvN6pWq', 'professor'),
+('Aluno Teste', 'aluno@teste.com', '$2y$10$SuMJWq1QKX7q6B8h6LkzKuB4NQwQeZ5JvX8Ld9qFgHjR7tYvN6pWq', 'aluno');
+
+Senha para ambos: 123456
+
+=== SOLUÇÃO DE PROBLEMAS ===
+
+1. Erro de conexão com banco:
+   - Verifique se o MySQL está ativo no AWebServer
+   - Confirme o nome do banco: biblioteca_virtual
+
+2. Upload não funciona:
+   - Verifique permissões da pasta uploads/
+   - Confirme .user.ini está na raiz
+
+3. Página em branco:
+   - Ative display_errors no .user.ini
+   - Verifique logs do AWebServer
